@@ -3,88 +3,94 @@ import AppLayout from "../../layouts/AppLayout.astro";
 
 const appName = "Fast Slow";
 const primaryColor = "#F08549";
-const secondaryColor = "#416FD3";
-const backgroundColor = "#EFECE7";
 ---
 
 <AppLayout title={`${appName} — Privacy Policy`} description={`${appName} Privacy Policy`}>
     <section class="mx-auto max-w-4xl px-6 py-16">
         <article class="prose max-w-none">
             <h1 class="text-4xl font-extrabold mb-4" style={`color: ${primaryColor}`}>Privacy Policy</h1>
-            <p class="text-sm text-zinc-500 mb-8">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+            <p class="text-sm text-zinc-500 mb-8">Last updated: December 1, 2026</p>
 
             <p class="text-zinc-700 mb-8">
-                Fast Slow is designed with privacy at its core. We believe your fasting journey is personal, 
-                and your data should stay private. This policy explains how we protect your information and what 
-                data we collect (spoiler: very little).
+                Fast Slow is a fasting timer made by one developer. Your fasts are personal, so the app keeps what it
+                stores on your device and in your own iCloud. This policy says what the app stores, what it sends, and why.
             </p>
 
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>What We Don't Collect</h2>
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>What stays on your device and in your iCloud</h2>
             <ul class="mb-8">
-                <li>No personal information (name, email, phone)</li>
-                <li>No location data or GPS tracking</li>
-                <li>No browsing history or app usage across devices</li>
-                <li>No account registration required</li>
-                <li>No contact lists or social connections</li>
-                <li>No health data beyond fasting times</li>
+                <li><strong>Your fasts:</strong> start and end times, goals and fasting schedules.</li>
+                <li><strong>Your settings:</strong> schedules, reminders and display choices.</li>
+                <li><strong>iCloud sync:</strong> if iCloud is on, your fasts and settings sync through your private iCloud database. Only you can read it. We can't.</li>
             </ul>
 
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>What We Store Locally</h2>
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Apple Health</h2>
             <p class="text-zinc-700 mb-4">
-                Fast Slow stores the following information locally on your device to provide core functionality. 
-                This data never leaves your device unless you explicitly choose to back it up through your device's backup system.
-            </p>
-            <ol class="mb-8 list-decimal list-inside">
-                <li><strong>Fasting Sessions:</strong> Start and end times of your fasting periods to track progress and show history</li>
-                <li><strong>App Preferences:</strong> Your chosen fasting schedules, notification settings, and app theme preferences</li>
-                <li><strong>Notification Permissions:</strong> Whether you've granted permission for fasting reminders and completion notifications</li>
-            </ol>
-
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>App Store & Third-Party Services</h2>
-            
-            <h3 class="text-lg font-semibold text-zinc-900 mb-3">Apple App Store</h3>
-            <p class="text-zinc-700 mb-4">
-                Fast Slow is distributed through the Apple App Store. Apple may collect analytics data about app downloads, 
-                usage statistics, and crash reports according to their privacy policy. This data is anonymized and 
-                aggregated. You can opt out of sharing analytics with Apple in your device settings.
-            </p>
-            
-            <h3 class="text-lg font-semibold text-zinc-900 mb-3">Fast Slow Plus Subscription</h3>
-            <p class="text-zinc-700 mb-8">
-                If you subscribe to Fast Slow Plus, your subscription is processed by Apple. We receive anonymized 
-                transaction data to enable premium features but cannot identify individual users. All subscription 
-                management is handled through your Apple ID.
-            </p>
-
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Data Security</h2>
-            <p class="text-zinc-700 mb-4">
-                Since your data stays on your device, you have complete control over its security. Your fasting data is 
-                protected by your device's built-in security features, including:
+                If you turn on Weight Tracker, Fast Slow asks Apple Health for access to your body weight.
             </p>
             <ul class="mb-8">
-                <li>Device encryption and secure storage</li>
-                <li>App sandbox isolation from other apps</li>
-                <li>Your device passcode, Face ID, or Touch ID protection</li>
+                <li>Fast Slow reads your weight to show it in Stats next to your fasts.</li>
+                <li>Weights you add in Fast Slow are saved to Apple Health.</li>
+                <li>Your Health data stays on your device and in Apple Health. It is never sent to us, to our analytics service or to anyone else, and it is never used for advertising.</li>
+                <li>You can turn access off any time in the Health app or in iOS Settings, and turn Weight Tracker off in Fast Slow's Settings.</li>
             </ul>
 
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Children's Privacy</h2>
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Analytics and session replay</h2>
+            <p class="text-zinc-700 mb-4">
+                Fast Slow uses PostHog, an analytics service, to learn which features help and to find bugs. Data is
+                stored in PostHog's EU cloud. It is tied to a random ID made by the app, not to your name, email or Apple ID.
+                PostHog records:
+            </p>
+            <ul class="mb-4">
+                <li>which screens you open and which buttons you tap, and app errors;</li>
+                <li>simple facts about your use, such as how many fasts you have finished, your fasting schedule and whether weight tracking is on (never your weight);</li>
+                <li>for about half of the sessions, a screen recording at one frame every two seconds, so we can see where the app gets in the way. Text fields and every screen part that shows your weight are hidden in these recordings;</li>
+                <li>answers you give to short questions in the app, and problems you report from Settings.</li>
+            </ul>
             <p class="text-zinc-700 mb-8">
-                Fast Slow is not intended for children under 13 years of age. Intermittent fasting should only be practiced 
-                by adults or with appropriate medical guidance. We do not knowingly collect any information from children 
-                under 13. If you believe a child under 13 has used our app, please contact us immediately.
+                We don't sell or share this data, and we don't use it for advertising or to track you across other apps or websites.
             </p>
 
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Changes to This Policy</h2>
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Feature suggestions</h2>
             <p class="text-zinc-700 mb-8">
-                We may update this privacy policy from time to time to reflect changes in our practices or for legal reasons. 
-                When we make changes, we will update the "Last updated" date at the top of this policy. For significant changes, 
-                we may notify users through the app or other communication methods.
+                When you suggest a feature in Settings, your suggestion is saved in a public iCloud database so other
+                people can vote on it. If you add your email, it is stored with the suggestion so we can reply, and it is
+                not shown to others.
+            </p>
+
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Apple Intelligence</h2>
+            <p class="text-zinc-700 mb-8">
+                On supported devices, the greeting on Home is written by Apple Intelligence on your device. Nothing is sent to us for it.
+            </p>
+
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Tips</h2>
+            <p class="text-zinc-700 mb-8">
+                Tips are processed by Apple. We never see your payment details or your Apple ID.
+            </p>
+
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Apple</h2>
+            <p class="text-zinc-700 mb-8">
+                Apple may collect crash reports and usage data under its own privacy policy, if you allowed it in iOS Settings.
+            </p>
+
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Deleting your data</h2>
+            <p class="text-zinc-700 mb-8">
+                Delete All Data in Settings removes your fasts and settings from your device and iCloud. Weights stay in
+                Apple Health, where you can delete them.
+            </p>
+
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Children</h2>
+            <p class="text-zinc-700 mb-8">
+                Fast Slow is not meant for children under 13. Fasting should only be done by adults or with medical guidance.
+            </p>
+
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Changes</h2>
+            <p class="text-zinc-700 mb-8">
+                When this policy changes, we update the date at the top.
             </p>
 
             <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Contact</h2>
             <p class="text-zinc-700">
-                If you have any questions about this privacy policy or how Fast Slow handles your data, 
-                please contact us via the <a href="/contact" class="underline" style={`color: ${primaryColor}`}>contact page</a>.
+                Questions about privacy: use the <a href="/contact" class="underline" style={`color: ${primaryColor}`}>contact page</a>.
             </p>
         </article>
     </section>
