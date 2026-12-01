@@ -30,24 +30,17 @@ const primaryColor = "#F08549";
             <ul class="mb-8">
                 <li>Fast Slow reads your weight to show it in Stats next to your fasts.</li>
                 <li>Weights you add in Fast Slow are saved to Apple Health.</li>
-                <li>Your Health data stays on your device and in Apple Health. It is never sent to us, to our analytics service or to anyone else, and it is never used for advertising.</li>
+                <li>Your Health data stays on your device and in Apple Health. It is never sent to us or to anyone else, and it is never used for advertising.</li>
                 <li>You can turn access off any time in the Health app or in iOS Settings, and turn Weight Tracker off in Fast Slow's Settings.</li>
             </ul>
 
-            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Analytics and session replay</h2>
-            <p class="text-zinc-700 mb-4">
-                Fast Slow uses PostHog, an analytics service, to learn which features help and to find bugs. Data is
-                stored in PostHog's EU cloud. It is tied to a random ID made by the app, not to your name, email or Apple ID.
-                PostHog records:
-            </p>
-            <ul class="mb-4">
-                <li>which screens you open and which buttons you tap, and app errors;</li>
-                <li>simple facts about your use, such as how many fasts you have finished, your fasting schedule and whether weight tracking is on (never your weight);</li>
-                <li>for about half of the sessions, a screen recording at one frame every two seconds, so we can see where the app gets in the way. Text fields and every screen part that shows your weight are hidden in these recordings;</li>
-                <li>answers you give to short questions in the app, and problems you report from Settings.</li>
-            </ul>
+            <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Analytics</h2>
             <p class="text-zinc-700 mb-8">
-                We don't sell or share this data, and we don't use it for advertising or to track you across other apps or websites.
+                Fast Slow uses an analytics service to learn which features help and to find bugs. It records how the
+                app is used, such as which screens you open and app errors, and answers you give to short questions in
+                the app. This data is tied to a random ID made by the app, not to your name, email or Apple ID, and it
+                never includes your Health data. We don't sell or share it, and we don't use it for advertising or to
+                track you across other apps or websites.
             </p>
 
             <h2 class="text-2xl font-bold text-zinc-900 mb-4" style={`color: ${primaryColor}`}>Feature suggestions</h2>
