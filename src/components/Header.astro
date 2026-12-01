@@ -1,7 +1,6 @@
 ---
 import HeaderLink from "./HeaderLink.astro";
 import ProfileBadge from "./ProfileBadge.astro";
-import {Icon} from "astro-icon";
 
 import profilePictureBW from "../assets/profilePictures/profilePictureBW.jpeg";
 import logoZanCerne from "../assets/logoZanCerne.png";
@@ -18,8 +17,8 @@ const {title} = Astro.props;
         <button id="nav-button" onclick="triggerNavbar()" type="button" class="inline-flex items-center justify-center rounded-lg px-3 text-gray-400 hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-300 md:hidden">
             <span class="sr-only">Open main menu</span>
             <!-- MENU ICONS -->
-            <Icon name="tabler:menu-2" id="menu-icon" class="h-6 w-6" />
-            <Icon name="tabler:chevrons-up" id="close-icon" class="hidden h-6 w-6" />
+            <svg id="menu-icon" class="h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="close-icon" class="hidden h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 11l5-5l5 5M7 17l5-5l5 5"/></svg>
         </button>
     </div>
 

@@ -1,5 +1,11 @@
 ---
-import { Icon } from "astro-icon";
+// Inline SVGs (Tabler, MIT): the online icon service astro-icon used is gone.
+const icons: Record<string, string> = {
+    "tabler:chevron-left": "<svg class=\"my-auto h-4 w-4\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m15 6l-6 6l6 6\"/></svg>",
+    "tabler:chevron-right": "<svg class=\"my-auto h-4 w-4\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m9 6l6 6l-6 6\"/></svg>",
+    "tabler:arrow-left": "<svg class=\"my-auto h-4 w-4\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14M5 12l6 6m-6-6l6-6\"/></svg>",
+    "tabler:rss": "<svg class=\"my-auto h-4 w-4\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 19a1 1 0 1 0 2 0a1 1 0 1 0-2 0M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9\"/></svg>"
+};
 
 export interface Props {
     text?: string;
@@ -32,8 +38,8 @@ let {
               " " +
               className}
     >
-        {leftIcon && <Icon class="my-auto h-4 w-4" name={leftIcon} />}
+        {leftIcon && <Fragment set:html={icons[leftIcon]} />}
         {text && <span>{text}</span>}
-        {rightIcon && <Icon class="my-auto h-4 w-4" name={rightIcon} />}
+        {rightIcon && <Fragment set:html={icons[rightIcon]} />}
     </div>
 </a>
