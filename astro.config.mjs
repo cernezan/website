@@ -12,7 +12,7 @@ import AstroPWA from "@vite-pwa/astro";
 // https://astro.build/config
 export default defineConfig({
     site: "https://cernezan.com",
-    integrations: [mdx(), sitemap(), tailwind(), sitemap(), AstroPWA()],
+    integrations: [mdx(), sitemap({ filter: (page) => page !== "https://cernezan.com/fast-slow/" }), tailwind(), AstroPWA()],
     markdown: {
         drafts: false,
     },
