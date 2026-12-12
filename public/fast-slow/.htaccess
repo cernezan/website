@@ -1,0 +1,3 @@
+# Fast Slow has its own website now. Only this page moves: the app and the
+# App Store link to /fast-slow/privacy/, so that one must stay.
+RedirectMatch 301 ^/fast-slow/?(index\.html)?$ https://fastslow.cernezan.com/
