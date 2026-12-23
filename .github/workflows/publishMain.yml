@@ -46,3 +46,8 @@ jobs:
           after_script: |
             echo "Deployed files:"
             ls -la domains/cernezan.com/public_html
+
+      # The site is already live here, so a failed ping must not fail the deploy.
+      - name: Tell search engines (IndexNow)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs

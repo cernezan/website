@@ -26,6 +26,10 @@ Install dependencies:
 Run:
 `npm run dev`
 
+## IndexNow
+
+After each deploy, `scripts/indexnow.mjs` tells Bing and other IndexNow search engines to recrawl the site. The key is in the script and in `public/<key>.txt`; the two must match.
+
 ## Cloning the project
 
 Feel free to explore the code behind my website for inspiration or as a learning reference. Don't copy the code directly, and ensure you remove personal content, blog posts and more. The project is not intended to be used as a template.
