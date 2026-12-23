@@ -9,10 +9,13 @@ import tailwind from "@astrojs/tailwind";
 
 import AstroPWA from "@vite-pwa/astro";
 
+// Redirects and feeds, kept out of the sitemap and so out of IndexNow.
+const notPages = ["fast-slow", "feed", "rss", "rss.xml"].map((path) => `https://cernezan.com/${path}/`);
+
 // https://astro.build/config
 export default defineConfig({
     site: "https://cernezan.com",
-    integrations: [mdx(), sitemap({ filter: (page) => page !== "https://cernezan.com/fast-slow/" }), tailwind(), AstroPWA()],
+    integrations: [mdx(), sitemap({ filter: (page) => !notPages.includes(page) }), tailwind(), AstroPWA()],
     markdown: {
         drafts: false,
     },
